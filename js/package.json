@@ -1,6 +1,6 @@
 {
   "name": "picot-blocks-ref",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "PICOT Blocks の JS 参照実装（テストベクタのオラクル、兼 PICOT HMI のシミュレーター）",
   "private": true,
   "type": "module",

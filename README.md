@@ -36,6 +36,7 @@
 | `js/` | JavaScript の参照実装と、テストベクタを流す試験 |
 | `tools/st_check/` | ST の書き方の決まり（C-1〜C-8：多くの機種で通る書き方に限る）の検査 |
 | `tools/st_test/` | テストベクタを STruC++ の単体試験に変えて ST に流す道具 |
+| `tools/codesys/` | CODESYS に取り込める形（PLCopen XML）にする道具。できあがりの XML はリリースに添付（CODESYS での取り込みは未確認） |
 
 ## 使い方
 
